@@ -1,0 +1,45 @@
+46 questions retenues en tout
+(questions avec "!" considérées comme très importantes)
+
+
+A3!
+A4!
+A8b
+A9!
+A10-11 (nettoyage donnée)
+
+B2 (filtre la donnée)
+B3!
+B4
+B10
+B17 (corrélation entre emploi et natalité)
+B29-30
+B36(à retraiter)
+B40-41 (bilingue, trilingue)
+B42-47 (handicape présent)
+
+C11
+C13
+C14!
+
+D1
+D13!
+D25-27
+D36!
+D39
+D49 (revenus divers O/N)
+
+E1 (nombre a priori d'entreprises dans la zone)
+
+G1
+G2
+G4
+G6
+G7
+G9 (analyse dynamique du chômage)
+G11
+G17!
+G18!
+G21! (refus emploi)
+G23 (exigence salaire)
+G30! (travail passé O/N)
